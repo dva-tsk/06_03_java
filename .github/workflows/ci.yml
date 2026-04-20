@@ -12,7 +12,7 @@ jobs:
     # TODO: укажите нужные permissions для GITHUB_TOKEN
     permissions:
       contents: read
-      issues: write
+      packages: write
     steps:
       - name: Checkout Code
         uses: actions/checkout@v3
